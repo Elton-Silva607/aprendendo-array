@@ -40,11 +40,11 @@ Clique no nome de um arquivo para abrir o código no GitHub.
 
 | Arquivo | Atividade ou classe |
 | --- | --- |
-| [Exercicio01.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio01.java) | Exercício 1 |
-| [Exercicio02.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio02.java) | Exercício 2 |
-| [Exercicio03.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio03.java) | Exercício 3 |
-| [Exercicio04.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio04.java) | Exercício 4 |
-| [Exercicio05.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio05.java) | Exercício 5 |
+| [Exercicio01.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio01.java) | Classe de estruturas condicionais sem implementação |
+| [Exercicio02.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio02.java) | Classe de estruturas condicionais sem implementação |
+| [Exercicio03.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio03.java) | Classe de estruturas condicionais sem implementação |
+| [Exercicio04.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio04.java) | Classe de estruturas condicionais sem implementação |
+| [Exercicio05.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/exercicios/estruturascondicionais/Exercicio05.java) | Classe de estruturas condicionais sem implementação |
 
 ### flamingo / aprendendo / basico / pacote Estrutura De Reperticao
 
@@ -53,7 +53,7 @@ Clique no nome de um arquivo para abrir o código no GitHub.
 | [ArraysParte01.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/pacoteEstruturaDeReperticao/ArraysParte01.java) | Arrays Parte01 |
 | [ArraysParte02.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/pacoteEstruturaDeReperticao/ArraysParte02.java) | Arrays Parte02 |
 | [ArraysParte03.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/pacoteEstruturaDeReperticao/ArraysParte03.java) | Arrays Parte03 |
-| [exercicio01.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/pacoteEstruturaDeReperticao/exercicio01.java) | Exercício 1 |
+| [exercicio01.java](https://github.com/Elton-Silva607/aprendendo-array/blob/main/aprendendo-java/src/flamingo/aprendendo/basico/pacoteEstruturaDeReperticao/exercicio01.java) | Imprimir um nome dez vezes com for |
 
 ### flamingo / aprendendo / faccat
 
